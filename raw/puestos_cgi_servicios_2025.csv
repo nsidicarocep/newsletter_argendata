@@ -1,0 +1,24 @@
+Sector,Tipo sector,Puestos totales,Registrados,No registrados,No asalariados,Prop AR,Prop ANR,Prop NA
+Total general,Total,22752,11072,5608,6072,0.4866385373,0.2464838256,0.2668776371
+Total sector público (1),Total,3769,3769,0,0,1,0,0
+Total excluido sector público,Total,18983,7303,5608,6072,0.3847126376,0.2954222199,0.3198651425
+"Agricultura, ganadería, caza y silvicultura",Bienes,1445,339,586,521,0.2346020761,0.4055363322,0.3605536332
+Pesca,Bienes,25,15,4,6,0.6,0.16,0.24
+Explotación de minas y canteras,Bienes,113,99,11,3,0.8761061947,0.09734513274,0.02654867257
+Industria manufacturera,Bienes,2458,1153,515,790,0.4690805533,0.2095199349,0.3213995118
+"Electricidad, gas y agua",Servicios,140,96,32,12,0.6857142857,0.2285714286,0.08571428571
+Construcción,Bienes,1821,379,575,867,0.2081274025,0.3157605711,0.4761120264
+"Comercio mayorista, minorista y reparaciones",Servicios,4133,1335,914,1883,0.3230099202,0.2211468667,0.4556012582
+Hoteles y restaurantes,Servicios,874,305,333,237,0.3489702517,0.381006865,0.2711670481
+"Transporte, almacenamiento y comunicaciones",Servicios,1302,576,365,361,0.4423963134,0.2803379416,0.277265745
+Intermediación financiera,Servicios,307,238,29,40,0.7752442997,0.09446254072,0.1302931596
+"Actividades inmobiliarias, empresariales y de alquiler",Servicios,1614,932,134,548,0.5774473358,0.08302354399,0.3395291202
+Administración pública y defensa; planes de seguridad social de afiliación obligatoria,Servicios,1690,1690,0,0,1,0,0
+Enseñanza,Servicios,2321,2116,140,66,0.9116760017,0.06031882809,0.02843601896
+Enseñanza pública,Servicios,1568,1568,0,0,1,0,0
+Enseñanza privada,Servicios,753,547,140,66,0.7264276228,0.1859229748,0.08764940239
+Servicios sociales y de salud,Servicios,1582,841,339,402,0.5316055626,0.2142857143,0.2541087231
+Servicios sociales y de salud públicos,Servicios,510,510,0,0,1,0,0
+Servicios sociales y de salud privados,Servicios,1072,331,339,402,0.3087686567,0.3162313433,0.375
+"Otras actividades de servicios comunitarias, sociales y personales",Servicios,1296,490,467,338,0.3780864198,0.3603395062,0.2608024691
+Hogares privados con servicio doméstico,Servicios,1632,469,1163,0,0.287377451,0.712622549,0

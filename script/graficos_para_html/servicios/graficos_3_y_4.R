@@ -34,6 +34,8 @@ mostrar_etiquetas <- TRUE
 # 1. Cargar datos
 # ---------------------------------------------------------------------------
 
+# Los datos los saque manualmente de CGI y los guarde en 
+# https://docs.google.com/spreadsheets/d/1GLkfgDncfDFgqNh4WNjtznyO4I0Lsrj2voYyGq-FESM/edit?gid=0#gid=0
 data <- read_csv(file.path(instub, 'puestos_cgi_servicios_2025.csv'))
 
 
@@ -53,7 +55,8 @@ sectores_excluir <- c(
 )
 
 df_servicios <- data %>%
-  filter(`Tipo sector` == "Servicios",
+  mutate(`Tipo sector` = if_else(Sector == 'Electricidad, gas y agua','Bienes',`Tipo sector`)) %>% 
+  filter(`Tipo sector` == "Servicios" | Sector == 'Total excluido sector público',
          !Sector %in% sectores_excluir) %>%
   clean_names()
 
@@ -66,7 +69,7 @@ df_servicios <- data %>%
 
 df_servicios <- df_servicios %>%
   mutate(sector_corto = recode(sector,
-                               "Electricidad, gas y agua"                                                        = "Suministro EGA",
+                               #"Electricidad, gas y agua"                                                        = "Suministro EGA",
                                "Comercio mayorista, minorista y reparaciones"                                    = "Comercio",
                                "Hoteles y restaurantes"                                                          = "Hoteles y restaurantes",
                                "Transporte, almacenamiento y comunicaciones"                                     = "Transporte y comunicación",
@@ -76,7 +79,8 @@ df_servicios <- df_servicios %>%
                                "Enseñanza"                                                                       = "Enseñanza",
                                "Servicios sociales y de salud"                                                   = "Ss. sociales y salud",
                                "Otras actividades de servicios comunitarias, sociales y personales"              = "Ss. comunitarios",
-                               "Hogares privados con servicio doméstico"                                         = "S. doméstico"
+                               "Hogares privados con servicio doméstico"                                         = "S. doméstico",
+                               'Total excluido sector público'                                                   = "Total sector privado"
   ))
 
 
@@ -123,7 +127,7 @@ df_proporciones <- df_servicios %>%
 # 5. Grafico 2: barras horizontales con total de empleo por sector
 # ---------------------------------------------------------------------------
 
-grafico2 <- ggplot(df_totales, aes(x = puestos_totales, y = sector_corto)) +
+grafico2 <- ggplot(df_totales %>% filter(sector_corto != 'Total sector privado'), aes(x = puestos_totales, y = sector_corto)) +
   geom_col(fill = "#71b6c6", width = 0.75) +
   { if (mostrar_etiquetas)
     geom_text(
@@ -136,7 +140,8 @@ grafico2 <- ggplot(df_totales, aes(x = puestos_totales, y = sector_corto)) +
   } +
   scale_x_continuous(
     expand = expansion(mult = c(0, 0.12)),
-    labels = label_number(big.mark = ".", decimal.mark = ",")
+    labels = label_number(big.mark = ".", decimal.mark = ","),
+    breaks = c(0,1000,2000,3000,4000)# seq(min(df_totales$puestos_totales), max(df_totales$puestos_totales), length.out = 5),
   ) +
   xlab('') +
   ylab('') +
@@ -154,7 +159,8 @@ grafico2 <- ggplot(df_totales, aes(x = puestos_totales, y = sector_corto)) +
     panel.grid.major.y = element_blank(),
     axis.ticks         = element_blank(),
     axis.line.y        = element_blank(),
-    axis.text.x        = element_blank(),
+    plot.margin = margin(t = 5, r = 15, b = 5, l = -16.5, unit = "pt"),
+    axis.text.x        = element_text(family = "Aktiv", margin = margin(r = 10), size = 11, color = "black"),
     axis.text.y        = element_text(family = "Aktiv", margin = margin(r = 10), size = 11, color = "black")
   )
 
@@ -209,7 +215,9 @@ grafico3 <- ggplot(df_proporciones,
     panel.grid.major.y = element_blank(),
     axis.ticks         = element_blank(),
     axis.line.y        = element_blank(),
+    axis.line.x        = element_blank(),
     axis.text.x        = element_blank(),
+    plot.margin = margin(t = 5, r = 15, b = 5, l = -16.5, unit = "pt"),
     axis.text.y        = element_text(family = "Aktiv", margin = margin(r = 10), size = 11, color = "black")
   )
 
@@ -239,3 +247,6 @@ ggsave(
   height   = 5.5,
   dpi      = 300
 )
+
+write_csv(df_totales %>% filter(sector_corto != 'Total sector privado'),file.path(outstub,'g3.csv'))
+write_csv(df_proporciones,file.path(outstub,'g4.csv'))

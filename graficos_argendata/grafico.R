@@ -16,6 +16,7 @@ library(scales)
 library(ggrepel)
 library(svglite)
 library(showtext)
+library(ggtext)  # agregar al inicio
 options(OutDec = ",")
 setwd('C:/Users/nlsid/OneDrive/Documentos/Fundar/')
 # ==============================================================================
@@ -25,9 +26,9 @@ setwd('C:/Users/nlsid/OneDrive/Documentos/Fundar/')
 # Registrar la fuente (apuntando al archivo .ttf descargado)
 font_add(
   family  = "Aktiv",
-  regular = r'(graficos_argendata\AktivGrotesk-Regular.ttf)',
-  italic = r'(graficos_argendata\AktivGrotesk-Medium.ttf)',
-  bold    = r'(graficos_argendata\AktivGrotesk-Bold.ttf)'
+  regular = r'(newsletter_argendata/graficos_argendata\AktivGrotesk-Regular.ttf)',
+  italic = r'(newsletter_argendata/graficos_argendata\AktivGrotesk-Medium.ttf)',
+  bold    = r'(newsletter_argendata/graficos_argendata\AktivGrotesk-Bold.ttf)'
 )
 
 # Activar showtext y fijar resolución (clave para que ggsave no descalibre tamaños)
@@ -191,17 +192,24 @@ grafico <- ggplot(df_tabla_largo, aes(x = fecha, y = empresas, color = descripci
   # base_family aplica la fuente a TODOS los textos del theme
   theme_classic(base_size = 12, base_family = "Aktiv") +
   theme(
+    text               = element_text(color = "black"),
     legend.position    = "none",
-    plot.title         = element_text(family = "Aktiv", face = "bold", size = 14, margin = margin(b = 4)),
-    plot.subtitle      = element_text(family = "Aktiv", color = "grey40", size = 10, margin = margin(b = 12)),
-    plot.caption       = element_text(family = "Aktiv", color = "grey50", size = 8, hjust = 1),
+    legend.title = element_blank(),
+    legend.text        = element_markdown(family = "Aktiv", size = 11),
+    plot.title         = element_text(family = "Aktiv", face = "bold", size = 14, color = "black", margin = margin(b = 4)),
+    plot.subtitle      = element_text(family = "Aktiv", size = 10, color = "black", margin = margin(b = 12)),
+    plot.caption       = element_text(family = "Aktiv", size = 8,  color = "black", hjust = 1),
     panel.grid.minor   = element_blank(),
     panel.grid.major.x = element_blank(),
     panel.grid.major.y = element_blank(),
-    axis.ticks         = element_blank(),
-    axis.title.y       = element_text(family = "Aktiv", margin = margin(r = 8), color = "grey30"),
-    axis.text.x        = element_text(family = "Aktiv",margin = margin(t = 10),size=11),   # separa años del eje X
-    axis.text.y        = element_text(family = "Aktiv",margin = margin(r = 10),size=11)    # separa números del eje Y
+    #axis.ticks         = element_blank(),
+    legend.box.spacing = unit(0, "pt"),
+    plot.margin = margin(t = 5, r = 15, b = 5, l = -18.5, unit = "pt"),
+    legend.margin      = margin(t = 0, b = 0),
+    axis.title.y       = element_text(family = "Aktiv", margin = margin(r = 8), color = "black"),
+    axis.text.x        = element_text(family = "Aktiv", margin = margin(t = 10), size = 11),
+    axis.text.y        = element_text(family = "Aktiv", margin = margin(r = 10), size = 11),
+    #plot.margin        = margin(t = 10, r = 80, b = 10, l = 10)  # espacio a la derecha
   )
 
 grafico
@@ -212,16 +220,16 @@ grafico
 #write_csv(df_tabla_largo, file.path(outstub_tab, 'evolucion_jardines.csv'))
 
 ggsave(
-  filename = file.path( "graficos_argendata/evolucion_jardines.svg"),
+  filename = file.path( "newsletter_argendata/graficos_argendata/evolucion_jardines.svg"),
   plot     = grafico,
   device   = svglite,
   bg       = "white",
-  width    = 1,
+  width    = 10,
   height   = 5.5
 )
 
 ggsave(
-  filename = file.path("graficos_argendata/evolucion_jardines.png"),
+  filename = file.path("newsletter_argendata/graficos_argendata/evolucion_jardines.png"),
   plot     = grafico,
   device   = "png",
   bg       = "white",

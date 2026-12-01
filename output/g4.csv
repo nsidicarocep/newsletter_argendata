@@ -1,0 +1,34 @@
+sector_corto,categoria,proporcion
+Total sector privado,Asalariados registrados,0.3847126376
+Total sector privado,Asalariados no registrados,0.2954222199
+Total sector privado,No asalariados,0.3198651425
+Comercio,Asalariados registrados,0.3230099202
+Comercio,Asalariados no registrados,0.2211468667
+Comercio,No asalariados,0.4556012582
+Hoteles y restaurantes,Asalariados registrados,0.3489702517
+Hoteles y restaurantes,Asalariados no registrados,0.381006865
+Hoteles y restaurantes,No asalariados,0.2711670481
+Transporte y comunicación,Asalariados registrados,0.4423963134
+Transporte y comunicación,Asalariados no registrados,0.2803379416
+Transporte y comunicación,No asalariados,0.277265745
+Finanzas,Asalariados registrados,0.7752442997
+Finanzas,Asalariados no registrados,0.09446254072
+Finanzas,No asalariados,0.1302931596
+Ss. empresariales,Asalariados registrados,0.5774473358
+Ss. empresariales,Asalariados no registrados,0.08302354399
+Ss. empresariales,No asalariados,0.3395291202
+Adm. pública,Asalariados registrados,1
+Adm. pública,Asalariados no registrados,0
+Adm. pública,No asalariados,0
+Enseñanza,Asalariados registrados,0.9116760017
+Enseñanza,Asalariados no registrados,0.06031882809
+Enseñanza,No asalariados,0.02843601896
+Ss. sociales y salud,Asalariados registrados,0.5316055626
+Ss. sociales y salud,Asalariados no registrados,0.2142857143
+Ss. sociales y salud,No asalariados,0.2541087231
+Ss. comunitarios,Asalariados registrados,0.3780864198
+Ss. comunitarios,Asalariados no registrados,0.3603395062
+Ss. comunitarios,No asalariados,0.2608024691
+S. doméstico,Asalariados registrados,0.287377451
+S. doméstico,Asalariados no registrados,0.712622549
+S. doméstico,No asalariados,0

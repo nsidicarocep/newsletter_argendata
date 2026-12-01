@@ -129,22 +129,18 @@ grafico <- ggplot(df_tabla_largo, aes(x = anio, y = vab, color = descripcion)) +
 grafico <- ggplot(df_tabla_largo, aes(x = anio, y = vab, color = descripcion)) +
   geom_line(linewidth = 0.9) +
   # Etiquetas directas al final de cada línea
-  geom_text_repel(
+  geom_text(
     data = etiquetas_finales,
     aes(label = label),
-    family             = "Aktiv",
-    nudge_x            = 21000,        # 3 años de desplazamiento
-    hjust              = 0,              # IMPORTANTE: anclar por la izquierda
-    direction          = "y",
-    segment.color      = "transparent",
-    min.segment.length = 0,
-    box.padding        = 0.6,
-    size               = 3.7,
-    fontface           = "italic",
-    lineheight         = 0.9
+    family   = "Aktiv",
+    nudge_x  = 19000,
+    hjust    = 0,
+    size     = 3.7,
+    fontface = "italic",
+    lineheight = 0.9
   ) +
   scale_color_manual(values = c(
-    "Comercio, hoteles y restaurantes"   = "#ffc2c0",
+    "Comercio, hoteles y restaurantes"   = "#bd0b36",
     "Act. inmobiliarias y empresariales" = "#9cccd8",
     "Otros servicios"                    = "#6c9ed0",
     "Transporte y comunicaciones"        = "#f7afb3",

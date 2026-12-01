@@ -1,0 +1,192 @@
+seccion,indicador,valor,unidad,nota
+El dato,ultimo_anio_bm,2025,año,
+El dato,var_acum_1975_ARG,33.72,%,Argentina
+El dato,tasa_anual_1975_ARG,0.58,% anual,Argentina
+El dato,veces_1975_ARG,1.34,veces,Argentina
+El dato,var_acum_1975_WLD,124.23,%,Mundo
+El dato,tasa_anual_1975_WLD,1.63,% anual,Mundo
+El dato,veces_1975_WLD,2.24,veces,Mundo
+El dato,var_acum_1975_URY,168.4,%,Uruguay
+El dato,tasa_anual_1975_URY,1.99,% anual,Uruguay
+El dato,veces_1975_URY,2.68,veces,Uruguay
+El dato,var_acum_1975_USA,148.8,%,Estados Unidos
+El dato,tasa_anual_1975_USA,1.84,% anual,Estados Unidos
+El dato,veces_1975_USA,2.49,veces,Estados Unidos
+El dato,var_acum_1975_DEU,118.22,%,Alemania
+El dato,tasa_anual_1975_DEU,1.57,% anual,Alemania
+El dato,veces_1975_DEU,2.18,veces,Alemania
+El dato,var_acum_1975_BRA,89.32,%,Brasil
+El dato,tasa_anual_1975_BRA,1.28,% anual,Brasil
+El dato,veces_1975_BRA,1.89,veces,Brasil
+El dato,var_acum_1975_SGP,608.66,%,Singapur
+El dato,tasa_anual_1975_SGP,3.99,% anual,Singapur
+El dato,veces_1975_SGP,7.09,veces,Singapur
+El dato,var_acum_1975_CHN,3935.14,%,China
+El dato,tasa_anual_1975_CHN,7.68,% anual,China
+El dato,veces_1975_CHN,40.35,veces,China
+El dato,var_acum_1975_CHL,335.83,%,Chile
+El dato,tasa_anual_1975_CHL,2.99,% anual,Chile
+El dato,veces_1975_CHL,4.36,veces,Chile
+El dato,var_acum_1975_KOR,1167.92,%,Corea del Sur
+El dato,tasa_anual_1975_KOR,5.21,% anual,Corea del Sur
+El dato,veces_1975_KOR,12.68,veces,Corea del Sur
+El dato,var_acum_1975_EUU,130.7,%,Unión Europea
+El dato,tasa_anual_1975_EUU,1.69,% anual,Unión Europea
+El dato,veces_1975_EUU,2.31,veces,Unión Europea
+El dato,var_acum_1975_LCN,71.98,%,América Latina y el Caribe
+El dato,tasa_anual_1975_LCN,1.09,% anual,América Latina y el Caribe
+El dato,veces_1975_LCN,1.72,veces,América Latina y el Caribe
+El dato,var_acum_1975_SSF,8.48,%,África Subsahariana
+El dato,tasa_anual_1975_SSF,0.16,% anual,África Subsahariana
+El dato,veces_1975_SSF,1.08,veces,África Subsahariana
+El dato,tasa_anual_arg_1820_1975,1.36,% anual,"Maddison, PPA 2011"
+Por qué,var_arg_1975_1990,-18.33,%,
+Por qué,var_arg_1990_1998,39.84,%,
+Por qué,var_arg_1998_2002,-21.91,%,
+Por qué,var_arg_2002_2011,58.44,%,
+Por qué,var_arg_2011_2025,-5.37,%,
+Por qué,anio_pico_pib_pc_arg,2011,año,
+Siglo XIX,var_arg_1820_1900,188.06,%,
+Siglo XIX,tasa_arg_1820_1900,1.33,% anual,
+Siglo XIX,tasa_arg_1820_1870,0.77,% anual,
+Siglo XIX,tasa_arg_1870_1900,2.27,% anual,
+Siglo XIX,var_mundo_1820_1900,100.89,%,
+Siglo XIX,tasa_mundo_1820_1900,0.88,% anual,
+Siglo XIX,puesto_arg_crec_1820_1900,7,puesto,sobre 34 países con datos en 1820 y 1900
+Siglo XIX,n_paises_crec_1820_1900,34,países,
+Siglo XIX,var_1820_1900_Nueva Zelanda,729.42,%,Nueva Zelanda
+Siglo XIX,var_1820_1900_Australia,674.46,%,Australia
+Siglo XIX,var_1820_1900_Chile,310.92,%,Chile
+Siglo XIX,var_1820_1900_Canadá,222,%,Canadá
+Siglo XIX,var_1820_1900_Estados Unidos,200.58,%,Estados Unidos
+Siglo XIX,var_1820_1900_Francia,153.38,%,Francia
+Siglo XIX,var_1820_1900_Alemania,133.11,%,Alemania
+Siglo XIX,puesto_arg_nivel_pib_pc_1900,13,puesto,sobre 50 países con datos en 1900
+Siglo XIX,pib_pc_1900_Argentina,4583,USD PPA 2011,Argentina
+Siglo XIX,pib_pc_1900_Francia,4584,USD PPA 2011,Francia
+Siglo XIX,pib_pc_1900_Alemania,4758,USD PPA 2011,Alemania
+Siglo XIX,pib_pc_1900_Canadá,4640,USD PPA 2011,Canadá
+Siglo XIX,pib_pc_1900_Estados Unidos,8037.57,USD PPA 2011,Estados Unidos
+Siglo XIX,pib_pc_1900_Reino Unido,7594,USD PPA 2011,Reino Unido
+Siglo XIX,pib_pc_1900_Mundo,2265.47,USD PPA 2011,
+1900-1975,veces_arg_1900_1975,2.82,veces,
+1900-1975,tasa_arg_1900_1975,1.39,% anual,
+1900-1975,tasa_arg_1900_1929,1.45,% anual,
+1900-1975,tasa_arg_1929_1975,1.36,% anual,
+1900-1975,tasa_arg_1929_1950,0.63,% anual,
+1900-1975,tasa_arg_1950_1975,1.97,% anual,
+1900-1975,tasa_arg_1900_1950,1.11,% anual,
+1900-1975,tasa_arg_1950_1970,1.92,% anual,
+1900-1975,tasa_Mundo_1900_1950,0.79,% anual,Mundo
+1900-1975,tasa_Mundo_1950_1970,2.92,% anual,Mundo
+1900-1975,tasa_Europa Occidental_1900_1950,0.86,% anual,Europa Occidental
+1900-1975,tasa_Europa Occidental_1950_1970,4.08,% anual,Europa Occidental
+1900-1975,tasa_Australia_1900_1950,1.23,% anual,Australia
+1900-1975,tasa_Australia_1950_1970,2.45,% anual,Australia
+1900-1975,tasa_Estados Unidos_1900_1950,1.29,% anual,Estados Unidos
+1900-1975,tasa_Estados Unidos_1950_1970,2.29,% anual,Estados Unidos
+1900-1975,tasa_Francia_1900_1950,1.19,% anual,Francia
+1900-1975,tasa_Francia_1950_1970,4.02,% anual,Francia
+1900-1975,tasa_Alemania_1900_1950,0.53,% anual,Alemania
+1900-1975,tasa_Alemania_1950_1970,5.27,% anual,Alemania
+Provincias,ultimo_anio_provincias,2023,año,
+Provincias,var_nacional_1895_ult,197.09,%,
+Provincias,veces_nacional_1895_ult,2.97,veces,
+Provincias,n_prov_crecieron_mas_que_promedio,13,provincias,de 24
+Provincias,var_1895_ult_Buenos Aires,142.51,%,Buenos Aires
+Provincias,veces_1895_ult_Buenos Aires,2.43,veces,Buenos Aires
+Provincias,puesto_pib_pc_1895_Buenos Aires,10,puesto,Buenos Aires
+Provincias,var_1895_ult_CABA,574.94,%,CABA
+Provincias,veces_1895_ult_CABA,6.75,veces,CABA
+Provincias,puesto_pib_pc_1895_CABA,4,puesto,CABA
+Provincias,var_1895_ult_Catamarca,408.43,%,Catamarca
+Provincias,veces_1895_ult_Catamarca,5.08,veces,Catamarca
+Provincias,puesto_pib_pc_1895_Catamarca,23,puesto,Catamarca
+Provincias,var_1895_ult_Chaco,56.92,%,Chaco
+Provincias,veces_1895_ult_Chaco,1.57,veces,Chaco
+Provincias,puesto_pib_pc_1895_Chaco,9,puesto,Chaco
+Provincias,var_1895_ult_Chubut,427.37,%,Chubut
+Provincias,veces_1895_ult_Chubut,5.27,veces,Chubut
+Provincias,puesto_pib_pc_1895_Chubut,16,puesto,Chubut
+Provincias,var_1895_ult_Corrientes,167.13,%,Corrientes
+Provincias,veces_1895_ult_Corrientes,2.67,veces,Corrientes
+Provincias,puesto_pib_pc_1895_Corrientes,19,puesto,Corrientes
+Provincias,var_1895_ult_Córdoba,267.03,%,Córdoba
+Provincias,veces_1895_ult_Córdoba,3.67,veces,Córdoba
+Provincias,puesto_pib_pc_1895_Córdoba,15,puesto,Córdoba
+Provincias,var_1895_ult_Entre Ríos,178.18,%,Entre Ríos
+Provincias,veces_1895_ult_Entre Ríos,2.78,veces,Entre Ríos
+Provincias,puesto_pib_pc_1895_Entre Ríos,12,puesto,Entre Ríos
+Provincias,var_1895_ult_Formosa,7.82,%,Formosa
+Provincias,veces_1895_ult_Formosa,1.08,veces,Formosa
+Provincias,puesto_pib_pc_1895_Formosa,5,puesto,Formosa
+Provincias,var_1895_ult_Jujuy,208.97,%,Jujuy
+Provincias,veces_1895_ult_Jujuy,3.09,veces,Jujuy
+Provincias,puesto_pib_pc_1895_Jujuy,17,puesto,Jujuy
+Provincias,var_1895_ult_La Pampa,282.47,%,La Pampa
+Provincias,veces_1895_ult_La Pampa,3.82,veces,La Pampa
+Provincias,puesto_pib_pc_1895_La Pampa,11,puesto,La Pampa
+Provincias,var_1895_ult_La Rioja,309.78,%,La Rioja
+Provincias,veces_1895_ult_La Rioja,4.1,veces,La Rioja
+Provincias,puesto_pib_pc_1895_La Rioja,20,puesto,La Rioja
+Provincias,var_1895_ult_Mendoza,85.63,%,Mendoza
+Provincias,veces_1895_ult_Mendoza,1.86,veces,Mendoza
+Provincias,puesto_pib_pc_1895_Mendoza,8,puesto,Mendoza
+Provincias,var_1895_ult_Misiones,77.25,%,Misiones
+Provincias,veces_1895_ult_Misiones,1.77,veces,Misiones
+Provincias,puesto_pib_pc_1895_Misiones,14,puesto,Misiones
+Provincias,var_1895_ult_Neuquén,1856.08,%,Neuquén
+Provincias,veces_1895_ult_Neuquén,19.56,veces,Neuquén
+Provincias,puesto_pib_pc_1895_Neuquén,24,puesto,Neuquén
+Provincias,var_1895_ult_Río Negro,212.73,%,Río Negro
+Provincias,veces_1895_ult_Río Negro,3.13,veces,Río Negro
+Provincias,puesto_pib_pc_1895_Río Negro,13,puesto,Río Negro
+Provincias,var_1895_ult_Salta,202.89,%,Salta
+Provincias,veces_1895_ult_Salta,3.03,veces,Salta
+Provincias,puesto_pib_pc_1895_Salta,18,puesto,Salta
+Provincias,var_1895_ult_San Juan,76.65,%,San Juan
+Provincias,veces_1895_ult_San Juan,1.77,veces,San Juan
+Provincias,puesto_pib_pc_1895_San Juan,6,puesto,San Juan
+Provincias,var_1895_ult_San Luis,465.49,%,San Luis
+Provincias,veces_1895_ult_San Luis,5.65,veces,San Luis
+Provincias,puesto_pib_pc_1895_San Luis,21,puesto,San Luis
+Provincias,var_1895_ult_Santa Cruz,152.79,%,Santa Cruz
+Provincias,veces_1895_ult_Santa Cruz,2.53,veces,Santa Cruz
+Provincias,puesto_pib_pc_1895_Santa Cruz,1,puesto,Santa Cruz
+Provincias,var_1895_ult_Santa Fe,122.56,%,Santa Fe
+Provincias,veces_1895_ult_Santa Fe,2.23,veces,Santa Fe
+Provincias,puesto_pib_pc_1895_Santa Fe,3,puesto,Santa Fe
+Provincias,var_1895_ult_Santiago del Estero,386.02,%,Santiago del Estero
+Provincias,veces_1895_ult_Santiago del Estero,4.86,veces,Santiago del Estero
+Provincias,puesto_pib_pc_1895_Santiago del Estero,22,puesto,Santiago del Estero
+Provincias,var_1895_ult_Tierra del Fuego,315.95,%,Tierra del Fuego
+Provincias,veces_1895_ult_Tierra del Fuego,4.16,veces,Tierra del Fuego
+Provincias,puesto_pib_pc_1895_Tierra del Fuego,2,puesto,Tierra del Fuego
+Provincias,var_1895_ult_Tucumán,23.41,%,Tucumán
+Provincias,veces_1895_ult_Tucumán,1.23,veces,Tucumán
+Provincias,puesto_pib_pc_1895_Tucumán,7,puesto,Tucumán
+Provincias,rel_nac_1895_Buenos Aires,102.68,media nacional = 100,Buenos Aires
+Provincias,rel_nac_1914_Buenos Aires,107.95,media nacional = 100,Buenos Aires
+Provincias,rel_nac_2023_Buenos Aires,83.82,media nacional = 100,Buenos Aires
+Provincias,rel_nac_1895_CABA,133.61,media nacional = 100,CABA
+Provincias,rel_nac_1914_CABA,130.81,media nacional = 100,CABA
+Provincias,rel_nac_2023_CABA,303.53,media nacional = 100,CABA
+Provincias,rel_nac_1895_Córdoba,78.39,media nacional = 100,Córdoba
+Provincias,rel_nac_1914_Córdoba,92.78,media nacional = 100,Córdoba
+Provincias,rel_nac_2023_Córdoba,96.84,media nacional = 100,Córdoba
+Provincias,rel_nac_1895_Formosa,132.29,media nacional = 100,Formosa
+Provincias,rel_nac_1914_Formosa,97.22,media nacional = 100,Formosa
+Provincias,rel_nac_2023_Formosa,48.01,media nacional = 100,Formosa
+Provincias,rel_nac_1895_Mendoza,119.97,media nacional = 100,Mendoza
+Provincias,rel_nac_1914_Mendoza,84.25,media nacional = 100,Mendoza
+Provincias,rel_nac_2023_Mendoza,74.96,media nacional = 100,Mendoza
+Provincias,rel_nac_1895_Neuquén,39.79,media nacional = 100,Neuquén
+Provincias,rel_nac_1914_Neuquén,74.35,media nacional = 100,Neuquén
+Provincias,rel_nac_2023_Neuquén,261.99,media nacional = 100,Neuquén
+Provincias,rel_nac_1895_Santa Fe,134.27,media nacional = 100,Santa Fe
+Provincias,rel_nac_1914_Santa Fe,107.36,media nacional = 100,Santa Fe
+Provincias,rel_nac_2023_Santa Fe,100.59,media nacional = 100,Santa Fe
+Provincias,rel_nac_1895_Tucumán,124.95,media nacional = 100,Tucumán
+Provincias,rel_nac_1914_Tucumán,73.5,media nacional = 100,Tucumán
+Provincias,rel_nac_2023_Tucumán,51.9,media nacional = 100,Tucumán
+Provincias,rel_nac_prom_desde_1975_Buenos Aires,84.44,media nacional = 100,promedio de los años con dato desde 1975

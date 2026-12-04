@@ -114,4 +114,14 @@ ggsave(
   dpi      = 300
 )
 
+ggsave(
+  filename = file.path(outstub, "grafico5.svg"),
+  plot     = grafico,
+  device   = "svg",
+  bg       = "white",
+  width    = 10,
+  height   = 5.5,
+  dpi      = 300
+)
+
 write_csv(df_tabla_largo,file.path(outstub,'g5.csv'))

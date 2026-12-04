@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Gráfico Fundar</title>
+<script src="html2canvas.min.js"></script>
+<style>
+@font-face {
+  font-family: 'Aktiv Grotesk';
+  src: url('AktivGrotesk-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: block;
+}
+@font-face {
+  font-family: 'Aktiv Grotesk';
+  src: url('AktivGrotesk-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: block;
+}
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 24px;
+    background: #fafafa;
+    font-family: 'Aktiv Grotesk', sans-serif;
+    color: #1a1a1a;
+  }
+
+  /* Barra de controles arriba */
+  .controles {
+    width: 720px;
+    margin: 0 auto 16px;
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    justify-content: flex-end;
+  }
+  .controles label {
+    font-size: 13px;
+    color: #555;
+  }
+  .controles select, .controles button {
+    font-family: inherit;
+    font-size: 13px;
+    padding: 6px 12px;
+    border: 1px solid #1a1a1a;
+    background: white;
+    cursor: pointer;
+    border-radius: 3px;
+  }
+  .controles button {
+    background: #1a1a1a;
+    color: white;
+    font-weight: 600;
+  }
+  .controles button:hover { background: #333; }
+  .controles button:disabled { opacity: 0.5; cursor: wait; }
+
+  /* Contenedor exportable */
+  .recuadro {
+    width: 720px;
+    margin: 0 auto;
+    background: white;
+    border: 1px solid #1a1a1a;
+  }
+
+  .titulo {
+    background: #ebebeb;
+    border-bottom: 1px solid #1a1a1a;
+    padding: 14px 18px;
+    font-weight: 700;
+    font-size: 17px;
+  }
+
+  .subtitulo {
+    padding: 12px 18px;
+    font-size: 14px;
+    border-bottom: 1px solid #1a1a1a;
+  }
+
+  .grafico {
+    padding: 12px 18px;
+    border-bottom: 1px solid #1a1a1a;
+    text-align: center;
+  }
+  .grafico img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+  }
+
+  .fuente {
+    padding: 12px 18px;
+    font-size: 12.5px;
+    border-bottom: 1px solid #1a1a1a;
+  }
+  .fuente b { font-weight: 700; }
+
+  .nota {
+    padding: 12px 18px;
+    font-size: 12.5px;
+    border-bottom: 1px solid #1a1a1a;
+  }
+  .nota b { font-weight: 700; }
+
+  .logo {
+    padding: 8px 10px;
+    line-height: 0;
+    background: white;
+  }
+  .logo img {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+
+  @media print {
+    body { background: white; padding: 0; }
+    .controles { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<!-- Controles de descarga -->
+<div class="controles">
+  <label for="escala">Resolución:</label>
+  <select id="escala">
+    <option value="2">2x (estándar)</option>
+    <option value="3" selected>3x (alta)</option>
+    <option value="4">4x (muy alta)</option>
+    <option value="6">6x (impresión)</option>
+  </select>
+  <button id="descargar" onclick="descargarPNG()">Descargar PNG</button>
+</div>
+
+<div class="recuadro" id="recuadro">
+
+  <!-- 1. TÍTULO -->
+  <div class="titulo">
+    Crecimiento del PIB per cápita en el siglo XIX
+  </div>
+
+  <!-- 2. SUBTÍTULO -->
+  <div class="subtitulo">
+    Variación acumulada del PIB per cápita (en porcentaje). Los 15 países de mayor crecimiento y el promedio mundial, 1820-1900
+  </div>
+
+  <!-- 3. GRÁFICO -->
+  <div class="grafico">
+    <img src="crecimiento_g3.png" alt="Gráfico" crossorigin="anonymous">
+  </div>
+
+  <!-- 4. FUENTE -->
+  <div class="fuente">
+    <b>Fuente:</b> Argendata (Fundar) con base en Maddison Project Database 2023, Universidad de Groningen.
+  </div>
+
+  <!-- 4b. NOTA -->
+  <div class="fuente">
+    <b>Nota:</b> PIB per cápita en dólares a paridad de poder adquisitivo de 2011. El ranking considera los 34 países con datos para el período.
+  </div>
+
+  <!-- 5. LOGO -->
+  <div class="logo">
+    <img src="logo.png" alt="argendata . fundar" crossorigin="anonymous">
+  </div>
+
+</div>
+
+<script>
+function descargarPNG() {
+  const boton = document.getElementById('descargar');
+  const escala = parseInt(document.getElementById('escala').value, 10);
+  const recuadro = document.getElementById('recuadro');
+
+  boton.disabled = true;
+  boton.textContent = 'Generando...';
+
+  Promise.all([
+    document.fonts.ready,
+    ...Array.from(recuadro.querySelectorAll('img')).map(img =>
+      img.complete ? Promise.resolve() :
+      new Promise(res => { img.onload = res; img.onerror = res; })
+    )
+  ]).then(() => {
+    return html2canvas(recuadro, {
+      scale: escala,
+      backgroundColor: '#ffffff',
+      useCORS: true,
+      logging: false
+    });
+  }).then(canvas => {
+    const titulo = document.querySelector('.titulo').textContent.trim()
+      .toLowerCase()
+      .normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+      .replace(/[^a-z0-9]+/g, '-')
+      .replace(/(^-|-$)/g, '');
+
+    canvas.toBlob(blob => {
+      const url = URL.createObjectURL(blob);
+      const link = document.createElement('a');
+      link.href = url;
+      link.download = `${titulo || 'grafico'}-${escala}x.png`;
+      document.body.appendChild(link);
+      link.click();
+      document.body.removeChild(link);
+      URL.revokeObjectURL(url);
+
+      boton.disabled = false;
+      boton.textContent = 'Descargar PNG';
+    }, 'image/png');
+  }).catch(err => {
+    console.error(err);
+    alert('Error al generar la imagen. Si abriste el HTML con doble clic, probá servirlo desde un servidor local (ver instrucciones).');
+    boton.disabled = false;
+    boton.textContent = 'Descargar PNG';
+  });
+}
+</script>
+
+</body>
+</html>
